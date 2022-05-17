@@ -12,3 +12,4 @@ NOTA: senza i prerequisiti le pagine successive potrebbero non essere chiare
 ### Result
 il risultato viene visualizzato sullo schermo
 ### Example
+![immagine](https://github.com/riccardopozzoli/riccardo/blob/4d7a7ba0735faf6ee55fb47347a00adce0a26db1/1.PNG)
